@@ -233,9 +233,18 @@ I get impatient.
 
 <!-- MONTHLY:START -->
 
-_Last updated 2026-11-23, reporting through 2026-10. Paper money; fills are Alpaca's simulation._
+_Last updated 2026-12-01, reporting through 2026-11. Paper money; fills are Alpaca's simulation._
 
-First monthly readout lands on **2026-12-01**. All three accounts went live on the **2026-11-24** open with $100,000 each.
+![Live results through 2026-11](../img/algo-trading-bot/monthly/2026-11.png)
+
+| Portfolio | Equity | This month | Since start | Max drawdown | Strategy trades this month |
+|---|---|---|---|---|---|
+| Env A — Grok, 3x momentum | $100,034 | +0.03% (+$34) | +0.03% | 0.0% | 0 |
+| Env B — Opus, stock momentum | $100,037 | +0.04% (+$37) | +0.04% | 0.0% | 5 |
+| Env C — Opus, multi-asset trend | $100,034 | +0.03% (+$34) | +0.03% | 0.0% | 1 |
+| SPY buy & hold | $102,316 | +1.47% | +2.32% | -0.8% | — |
+
+Trades exclude moves in and out of the SGOV cash sleeve.
 
 <!-- MONTHLY:END -->
 
